@@ -1,0 +1,7 @@
+.message-list-rv {
+  flex-grow: 1;
+  width: 100%;
+  height: 100%;
+}
+
+/* react-virtualized의 기본 스타일이 대부분의 레이아웃을 처리합니다. */

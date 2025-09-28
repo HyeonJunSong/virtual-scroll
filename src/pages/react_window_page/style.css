@@ -1,0 +1,9 @@
+.message-list-virtualized {
+  flex-grow: 1;
+  overflow: hidden; /* The list component handles its own scrolling */
+}
+
+/* Override margin for MessageBubble inside the virtualized list for better spacing */
+.message-list-virtualized .message-bubble-container {
+  margin: 4px 10px;
+}
